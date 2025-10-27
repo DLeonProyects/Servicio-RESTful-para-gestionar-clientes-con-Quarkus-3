@@ -185,8 +185,13 @@ curl -i -X DELETE http://localhost:8080/api/clients/3b9e1807-8702-4693-8fd3-88e3
 ## ✅ Validaciones
 - `@NotBlank` en campos requeridos
 - `@Email` en `correo`
+- `direccion` máximo 255 caracteres
+- `telefono` máximo 30 caracteres
 - `codigoPais` con longitud 2 o 3 (ISO 3166 alpha-2 o alpha-3)
 - `correo` único (constraint de BD + verificación de servicio)
+
+Notas sobre mensajes:
+- Mensajes de validación en español y concisos (muestran solo el nombre del campo). Ejemplos: "correo: debe ser un email válido", "direccion: no debe estar en blanco".
 
 ## ❌ Errores estandarizados
 Las respuestas de error usan el esquema:
